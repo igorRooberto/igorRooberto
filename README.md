@@ -50,8 +50,8 @@ Estudante de Engenharia de Software na UNICEPLAC - DF (4º semestre), com conclu
 ##  GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=igorRooberto&show_icons=true&theme=tokyonight&count_private=true&hide_title=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorRooberto&layout=compact&langs_count=10&theme=tokyonight"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=igorRooberto&show_icons=true&theme=tokyonight&count_private=true&hide_title=true"/>
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorRooberto&layout=compact&langs_count=10&theme=tokyonight"/>
 </div>
 
 ---
