@@ -51,9 +51,9 @@ Estudante de Engenharia de Software na UNICEPLAC - DF (4º semestre), com conclu
 
 ### Projetos Destacados
 
-* **[Fish-Log](https://github.com/igorRooberto/fish-log)** -
+- **[Fish-Log](https://github.com/igorRooberto/fish-log)** - API REST em Java 21 e Spring Boot para registrar atividades de pesca. Permite gerenciar pescarias (com validação de período e localização), registrar capturas ligadas a espécies e iscas, e manter um catálogo de espécies. Usa arquitetura em camadas (Use Cases, DTOs e Mappers), tratamento global de exceções, documentação OpenAPI e Docker.
 
-* **[Perguntex](https://github.com/igorRooberto/perguntex)** - 
+- **[Perguntex](https://github.com/igorRooberto/perguntex)** - API REST em Java 21 e Spring Boot que usa RAG (Retrieval-Augmented Generation) para responder perguntas sobre os próprios documentos do usuário. Combina chunking, embeddings com Spring AI e pgvector, busca semântica e LLMs para gerar respostas contextualizadas, com persistência em PostgreSQL.
 
 
 
