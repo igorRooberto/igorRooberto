@@ -4,7 +4,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=igorrdev.java@gmail.com)
 
 ## Sobre Mim
-Estudante de Engenharia de Software na UNICEPLAC - DF (4º semestre), com conclusão prevista para o 2º semestre de 2028. Busco uma oportunidade de estágio como desenvolvedor Back-End *Java/Spring* para aplicar conhecimentos em APIs RESTful e banco de dados, contribuindo com soluções inovadoras e desenvolvendo habilidades técnicas em um ambiente profissional. Sou apaixonado por arquitetura limpa, APIs RESTful e construção de soluções eficientes para bancos de dados.
+Estudante de Engenharia de Software na UNICEPLAC - DF (5º semestre), com conclusão prevista para o 2º semestre de 2028. Busco uma oportunidade de estágio como desenvolvedor Back-End *Java/Spring* para aplicar conhecimentos em APIs RESTful e banco de dados, contribuindo com soluções inovadoras e desenvolvendo habilidades técnicas em um ambiente profissional. Sou apaixonado por arquitetura limpa, APIs RESTful e construção de soluções eficientes para bancos de dados.
 
 </div>
 
@@ -30,12 +30,16 @@ Estudante de Engenharia de Software na UNICEPLAC - DF (4º semestre), com conclu
         <br>Git
       </td>
       <td align="center" width="120">
-        <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-        <br>GitHub
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" />
+        <br>Docker
       </td>
-      <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" />
-     <br>Docker
+      <td align="center" width="120">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" width="48" height="48" alt="JUnit" />
+        <br>JUnit
+      </td>
+      <td align="center" width="120">
+        <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=java&logoColor=white" height="28" alt="Mockito" />
+        <br>Mockito
       </td>
     </tr>
   </table>
