@@ -38,6 +38,10 @@ Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizan
         <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=java&logoColor=white" height="28" alt="Mockito" />
         <br>Mockito
       </td>
+      <td align="center" width="100">
+        <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white" height="28" alt="Flyway" />
+        <br>Flyway
+      </td>
     </tr>
   </table>
 </div>
