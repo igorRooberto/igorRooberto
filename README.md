@@ -1,7 +1,3 @@
-# Igor Roberto  - Desenvolvedor Back-End
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white )](https://www.linkedin.com/in/igorroberto05)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=igorrdev.java@gmail.com)
 
 ## Perfil Profissional
 Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizando Java e Spring Boot. Experiência prática no desenvolvimento de APIs REST, autenticação e autorização com Spring Security e JWT, persistência de dados com PostgreSQL, JPA/Hibernate, versionamento de banco com Flyway e conteinerização com Docker. Busco oportunidade de estágio em Brasília, DF ou remoto para aplicar boas práticas de arquitetura em camadas, automação de testes e código limpo em projetos reais.
