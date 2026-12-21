@@ -1,5 +1,5 @@
 
-![Igor Roberto Silva Lopes](https://capsule-render.vercel.app/api?type=slice&color=0:0f2027,100:2c5364&height=200&section=header&text=Igor%20Roberto%20Silva%20Lopes&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Back-end%20Java%20%7C%20Engenharia%20de%20Software&descSize=18&descAlignY=62)
+![Igor Roberto Silva Lopes](https://capsule-render.vercel.app/api?type=slice&color=0:1e0b36,100:5b21b6&height=200&section=header&text=Igor%20Roberto%20Silva%20Lopes&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Back-end%20Java%20%7C%20Engenharia%20de%20Software&descSize=18&descAlignY=62)
 
 ## Perfil Profissional
 Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizando Java e Spring Boot. Experiência prática no desenvolvimento de APIs REST, autenticação e autorização com Spring Security e JWT, persistência de dados com PostgreSQL, JPA/Hibernate, versionamento de banco com Flyway e conteinerização com Docker. Busco oportunidade de estágio ou júnior, em Brasília-DF ou remoto para aplicar boas práticas de arquitetura em camadas, automação de testes e código limpo em projetos reais.
