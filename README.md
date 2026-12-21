@@ -6,9 +6,7 @@ Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizan
 
 </div>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=3498db&size=30&center=true&vCenter=true&width=1000&lines=IGOR+ROBERTO;SOFTWARE+DEVELOPER;BACKEND+JAVA+DEVELOPER;SPRING+BOOT)](https://git.io/typing-svg)
-
-
+## Stack
 <div align="center">
   <table>
     <tr>
