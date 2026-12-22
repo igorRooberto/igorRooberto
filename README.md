@@ -61,6 +61,8 @@ Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizan
 
 - **[Perguntex](https://github.com/igorRooberto/perguntex)** - API REST em Java 21 e Spring Boot que usa RAG (Retrieval-Augmented Generation) para responder perguntas sobre os próprios documentos do usuário. Combina chunking, embeddings com Spring AI e pgvector, busca semântica e LLMs para gerar respostas contextualizadas, com persistência em PostgreSQL.
 
+## Atualmente Aprendendo
+
 ## Contato
 
 Pelo [LinkedIn](<https://www.linkedin.com/in/igorroberto05/>) ou por e-mail: <igorrdev.java@gmail.com>
