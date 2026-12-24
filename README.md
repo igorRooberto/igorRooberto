@@ -63,6 +63,8 @@ Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizan
 
 ## Atualmente Aprendendo
 
+- Testes unitários / Testes de Integração
+
 ## Contato
 
 Pelo [LinkedIn](<https://www.linkedin.com/in/igorroberto05/>) ou por e-mail: <igorrdev.java@gmail.com>
