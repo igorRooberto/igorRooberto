@@ -64,6 +64,7 @@ Estudante de Engenharia de Software (5º semestre) com foco em Back-End utilizan
 ## Atualmente Aprendendo
 
 - Testes unitários / Testes de Integração
+- DSA / LeetCodes
 
 ## Contato
 
